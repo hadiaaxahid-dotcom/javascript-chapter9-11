@@ -1,0 +1,14 @@
+h1{
+    font-style: italic;
+    align-items: center;
+    margin-top: 100px;
+}
+.red{
+    color: red;
+}
+.yellow{
+    color: yellow;
+}
+.green{
+    color: green;
+}
